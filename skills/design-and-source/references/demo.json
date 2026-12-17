@@ -1,0 +1,56 @@
+{
+  "mode": "demo",
+  "as_of": "2026-01-10",
+  "valid_days": 7,
+  "currency": "CNY",
+  "basis": "虚构目录，统一按商品标价，不计配送",
+  "budget": "24.00",
+  "parts": {
+    "card": "90 × 54 mm 纸卡，张",
+    "cover": "透明卡套，内腔容纳纸卡，外宽 94 mm，装卡厚 0.8 mm，个",
+    "single": "单槽桌牌座，适配 0.7–1.0 mm，含套占地 94 × 50 mm，个",
+    "triple": "三联桌牌座，三槽独立，适配 0.7–1.0 mm，净宽各 95 mm，外廓 292 × 55 mm，条"
+  },
+  "stock": {"card": 12},
+  "plans": [
+    {"id": "A", "design": "每桌三个单座", "needs": {"card": 12, "single": 12, "cover": 12}},
+    {"id": "B", "design": "每桌一个三联座", "needs": {"card": 12, "triple": 4, "cover": 12}}
+  ],
+  "offers": [
+    {
+      "id": "S10", "variant": "单座十件包", "contains": {"single": 10}, "price": "9.90",
+      "fit": "match", "source": "虚构目录甲 §1", "observed": "2026-01-09",
+      "evidence": "底宽 88 mm、深 50 mm，槽厚范围 0.7–1.0 mm，卡套决定总宽。"
+    },
+    {
+      "id": "S6", "variant": "单座六件包", "contains": {"single": 6}, "price": "9.30",
+      "fit": "match", "source": "虚构目录乙 §1", "observed": "2026-01-08",
+      "evidence": "六个同规格单座，卡套装入后每个占 94 × 50 mm，槽厚 0.7–1.0 mm。"
+    },
+    {
+      "id": "H20", "variant": "透明套二十个", "contains": {"cover": 20}, "price": "5.80",
+      "fit": "match", "source": "虚构目录乙 §2", "observed": "2026-01-08",
+      "evidence": "可装 90 × 54 mm，外宽 94 mm，含卡厚 0.8 mm。"
+    },
+    {
+      "id": "T2", "variant": "三联座两条", "contains": {"triple": 2}, "price": "9.80",
+      "fit": "match", "source": "虚构目录甲 §2", "observed": "2026-01-09",
+      "evidence": "每条 292 × 55 mm，独立 95 mm 槽三道，厚度范围 0.7–1.0 mm。"
+    },
+    {
+      "id": "KIT", "variant": "三联座两条配六个透明套", "contains": {"triple": 2, "cover": 6}, "price": "11.40",
+      "fit": "match", "source": "虚构目录丙 §3", "observed": "2026-01-10",
+      "evidence": "三联座与 T2 同尺寸同槽，所附六套与 H20 同尺寸，逐槽独立插拔。"
+    },
+    {
+      "id": "WIDE", "variant": "宽款三联座", "contains": {"triple": 1}, "price": "2.00",
+      "fit": "mismatch", "source": "虚构目录丙 §4", "observed": "2026-01-10",
+      "evidence": "底宽 315 mm，超过可用 300 mm。"
+    },
+    {
+      "id": "MAYBE", "variant": "三联座散件", "contains": {"triple": 1}, "price": "1.60",
+      "minimum": 10, "fit": "unknown", "source": "虚构目录丁 §1", "observed": "2026-01-09",
+      "evidence": "仅列宽度 290 mm，未确认槽厚和三槽独立性。"
+    }
+  ]
+}
